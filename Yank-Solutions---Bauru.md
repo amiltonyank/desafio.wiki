@@ -16,6 +16,32 @@ O código desenvolvido na linguagem JAVA.
 
 ***
 
+
+**Banco de Dado utilizado: Mysql** 
+
+ **Host      : develooper.com.br**
+
+ **user_name : amilton_yank**
+
+ **password  : amilton_yank**
+
+ **port      : 3306**
+
+
+CREATE TABLE `Ecommerce` (
+  `id_ecommerce` int(11) NOT NULL AUTO_INCREMENT,
+  `seq` varchar(20) COLLATE utf8_unicode_ci DEFAULT NULL,
+  `title` varchar(200) COLLATE utf8_unicode_ci DEFAULT NULL,
+  `subTitle` varchar(200) COLLATE utf8_unicode_ci DEFAULT NULL,
+  `preco` decimal(18,4) DEFAULT NULL,
+  `avaliacao` varchar(100) COLLATE utf8_unicode_ci DEFAULT NULL,
+  `tipocapa` varchar(100) COLLATE utf8_unicode_ci DEFAULT NULL,
+  `link` text COLLATE utf8_unicode_ci,
+  PRIMARY KEY (`id_ecommerce`)
+) ENGINE=InnoDB AUTO_INCREMENT=1426 DEFAULT CHARSET=utf8 COLLATE=utf8_unicode_ci;
+
+***
+
 **IDE-Desenvolvimento** **Eclipse Standard 4.4**: [https://www.eclipse.org/downloads/packages/release/luna/r/eclipse-standard-44](https://www.eclipse.org/downloads/packages/release/luna/r/eclipse-standard-44)
 
 ***
