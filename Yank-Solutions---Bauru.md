@@ -82,3 +82,20 @@ Depois o fluxo deverá acessar a URL:[https://www.4devs.com.br/gerador_de_cpf: ]
  
 E gerar um CPF para cada Nick capturado anteriormente, no final o fluxo do Nicks e CPFS devem ser armazenados em um arquivo TXT,
 separando os campos por “;” com nome do arquivo "**nickscpf_yank.txt**" no diretório do projeto.
+
+
+***
+
+**Conclusão Final:**
+ Foi desenvolvido 2 desafio de Analise, logica de programação e desenvolvimento na linguagem Java.
+ 
+ **Prazo para desenvolvimento: ** 
+
+  12 e 13 -> Conhecimentos da linguagem JAVA e ambiente de desenvolvimento.  
+
+  14 e 15 -> Analisando as ferramentas e instalação lib.  
+
+  16 e 17 -> Desenvolvendo Desafio E-Commerce e Desafio dos Nicks.  
+
+  17 e 18 -> Criando repositório GitHab e Google Drive
+ 
