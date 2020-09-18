@@ -19,3 +19,10 @@ Os dados que devem ser coletados são: **Sequencia, Titulo, Sub-Titulo, Preço, 
 
 **2- Projeto: Desafio Nicks**
 
+Desenvolver um projeto que acesse
+https://www.4devs.com.br/gerador_de_nicks
+
+Formulário deve ser preenchido automaticamente pela automação: 
+ Metodo             :**Aleatório**
+ Nº de Nicks a gerar: 50
+ Números de letra   : 8
