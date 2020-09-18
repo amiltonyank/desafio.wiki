@@ -26,6 +26,13 @@ Formulário deve ser preenchido automaticamente pela automação:
 
    - Metodo             :**Aleatório**
 
-   - Nº de Nicks a gerar: 50
+   - Nº de Nicks a gerar: **50**
 
-   - Números de letra   : 8
+   - Números de letra   : **8**
+
+O fluxo deve clicar em “**Gerar Nicks**”, e capturar os **50 Nicks** gerados.
+
+Depois o fluxo deverá acessar a URL:[https://www.4devs.com.br/gerador_de_cpf: ](https://www.4devs.com.br/gerador_de_cpf: )
+ 
+E gerar um CPF para cada Nick capturado anteriormente, no final o fluxo do Nicks e CPFS devem ser armazenados em um arquivo TXT,
+separando os campos por “;” com nome do arquivo "**nickscpf_yank.txt**" no diretório do projeto.
