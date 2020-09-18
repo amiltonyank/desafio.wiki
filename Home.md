@@ -5,9 +5,21 @@
 
 O código desenvolvido na linguagem JAVA. 
 
-Ferramentas utilizadas no WebCrawler:
+
+***
+
+
+
+**Ferramentas utilizadas no WebCrawler:**
 * Jsoup
 * Selenium
+
+***
+
+**IDE-Desenvolvimento** **Eclipse Standard 4.4**: [https://www.eclipse.org/downloads/packages/release/luna/r/eclipse-standard-44](https://www.eclipse.org/downloads/packages/release/luna/r/eclipse-standard-44)
+
+***
+
 
 **1- Projeto: Desafio E-Commerce**
 
@@ -15,6 +27,8 @@ O Crawler vai acessar o link [Amazon dos melhores vendedores de livro.](https://
 
 Os dados que devem ser coletados são: **Sequencia, Titulo, Sub-Titulo, Preço, Avaliação, Tipo capa, Link**
 
+
+***
 
 
 **2- Projeto: Desafio Nicks**
