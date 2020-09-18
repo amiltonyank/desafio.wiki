@@ -23,6 +23,9 @@ Desenvolver um projeto que acesse
 https://www.4devs.com.br/gerador_de_nicks
 
 Formulário deve ser preenchido automaticamente pela automação: 
- Metodo             :**Aleatório**
- Nº de Nicks a gerar: 50
- Números de letra   : 8
+
+   - Metodo             :**Aleatório**
+
+   - Nº de Nicks a gerar: 50
+
+   - Números de letra   : 8
