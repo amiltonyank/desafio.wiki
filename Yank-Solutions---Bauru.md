@@ -109,11 +109,11 @@ separando os campos por “;” com nome do arquivo "**nickscpf_yank.txt**" no d
  
  **Etapa para Desenvolvimento**:
 
-  12 e 13 -> Conhecimentos da linguagem JAVA e ambiente de desenvolvimento.  
+  12 e 13 -> Conhecimento da linguagem JAVA e ambiente de desenvolvimento.  
 
-  14 e 15 -> Analisando as ferramentas e instalação lib.  
+  14 e 15 -> Analisando as ferramentas e instalando as libs.  
 
-  16 e 17 -> Desenvolvendo Desafio E-Commerce e Desafio dos Nicks.  
+  16 e 17 -> Desenvolvendo o Desafio E-Commerce e Desafio dos Nicks.  
 
   17 e 18 -> Criando repositório GitHab e Google Drive
  
