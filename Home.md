@@ -15,3 +15,7 @@ O Crawler vai acessar o link [Amazon dos melhores vendedores de livro.](https://
 
 Os dados que devem ser coletados são: **Sequencia, Titulo, Sub-Titulo, Preço, Avaliação, Tipo capa, Link**
 
+
+
+**2- Projeto: Desafio Nicks**
+
