@@ -20,29 +20,43 @@ O código desenvolvido na linguagem JAVA.
 **Banco de Dado utilizado: Mysql** 
 
 
+ Host      : **develooper.com.br**
 
- **Host      : develooper.com.br**
+ Banco  : **amilton_yank**
 
- ** Banco**  : amilton_yank
+ user_name : **amilton_yank**
 
- **user_name : amilton_yank**
+ password  : **123456**
 
- **password  : 123456**
+ port      : **3306**
 
- **port      : 3306**
+***
 
 
-CREATE TABLE `Ecommerce` (
+**Tabela Ecommerce:**
+
+ CREATE TABLE `Ecommerce` (
+
   `id_ecommerce` int(11) NOT NULL AUTO_INCREMENT,
+
   `seq` varchar(20) COLLATE utf8_unicode_ci DEFAULT NULL,
+
   `title` varchar(200) COLLATE utf8_unicode_ci DEFAULT NULL,
+
   `subTitle` varchar(200) COLLATE utf8_unicode_ci DEFAULT NULL,
+
   `preco` decimal(18,4) DEFAULT NULL,
+
   `avaliacao` varchar(100) COLLATE utf8_unicode_ci DEFAULT NULL,
+
   `tipocapa` varchar(100) COLLATE utf8_unicode_ci DEFAULT NULL,
+
   `link` text COLLATE utf8_unicode_ci,
+
   PRIMARY KEY (`id_ecommerce`)
+
 ) ENGINE=InnoDB AUTO_INCREMENT=1426 DEFAULT CHARSET=utf8 COLLATE=utf8_unicode_ci;
+
 
 ***
 
