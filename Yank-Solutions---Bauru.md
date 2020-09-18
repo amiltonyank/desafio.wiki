@@ -89,7 +89,7 @@ separando os campos por “;” com nome do arquivo "**nickscpf_yank.txt**" no d
 **Conclusão Final:**
  Foi desenvolvido 2 desafio de Analise, logica de programação e desenvolvimento na linguagem Java.
  
- **Prazo para desenvolvimento: ** 
+ **Etapa para Desenvolvimento**:
 
   12 e 13 -> Conhecimentos da linguagem JAVA e ambiente de desenvolvimento.  
 
