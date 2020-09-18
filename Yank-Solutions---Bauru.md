@@ -115,5 +115,5 @@ separando os campos por “;” com nome do arquivo "**nickscpf_yank.txt**" no d
 
   16 e 17 -> Desenvolvendo o Desafio E-Commerce e Desafio dos Nicks.  
 
-  17 e 18 -> Criando repositório GitHab e Google Drive
+  17 e 18 -> Criando repositório GitHub e Google Drive
  
