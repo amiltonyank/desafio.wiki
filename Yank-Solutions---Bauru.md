@@ -52,6 +52,12 @@ CREATE TABLE `Ecommerce` (
 O Crawler vai acessar o link [Amazon dos melhores vendedores de livro.](https://www.amazon.com/gp/bestsellers/books/283155/ref=s9%20acad%20ri%20bw%20clnk/)
 
 Os dados que devem ser coletados são: **Sequencia, Titulo, Sub-Titulo, Preço, Avaliação, Tipo capa, Link**
+Projeto vai extrair os dados e salvar no banco de dados conforme as informação de acesso acima.
+
+Relatório em tela:
+
+1. QUATRO MELHORES VENDEDORES DE LIVROS MAIS BEM AVALIADOS.
+2. MAIOR E MENOR PREÇO.
 
 
 ***
