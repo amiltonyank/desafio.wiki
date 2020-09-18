@@ -19,11 +19,15 @@ O código desenvolvido na linguagem JAVA.
 
 **Banco de Dado utilizado: Mysql** 
 
+
+
  **Host      : develooper.com.br**
+
+ ** Banco**  : amilton_yank
 
  **user_name : amilton_yank**
 
- **password  : amilton_yank**
+ **password  : 123456**
 
  **port      : 3306**
 
